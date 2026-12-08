@@ -26,6 +26,15 @@
 .offer .or.key dd small{font-family:var(--mono);font-weight:400;font-size:9.5px;letter-spacing:.14em;color:var(--ink-soft);margin-left:6px;}
 .offer .of{padding:9px 16px;border-top:1.5px solid var(--ink);font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);}
 
+/* what it replaces */
+.pr-replace{background:var(--obsidian);border-bottom:1px solid var(--line);padding:22px 0 20px;}
+.pr-replace .row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+.pr-replace .lab{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);white-space:nowrap;}
+.pr-replace ul{list-style:none;margin:0;padding:0;display:flex;gap:10px;flex-wrap:wrap;}
+.pr-replace li{font-family:var(--disp);font-weight:700;font-size:17px;letter-spacing:.07em;text-transform:uppercase;border:1.5px solid var(--wire);background:var(--paper2);padding:7px 14px 6px;line-height:1.2;}
+.pr-replace .stays{margin:12px 0 0;font-size:14.5px;color:var(--faint);}
+.pr-replace .stays b{color:var(--ink-soft);}
+
 /* value band */
 .pr-value{background:var(--paper2);border-bottom:1px solid var(--line);padding:0;}
 .pr-value .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);border-left:1px solid var(--line);border-right:1px solid var(--line);}
