@@ -29,6 +29,8 @@ Make changes on a branch, open a PR, and check the preview URL Vercel posts befo
 | `index.html` | Page structure and all copy |
 | `styles.css` | All styling, including the design tokens in `:root` |
 | `app.js` | Interactions (the living facility model, scroll behavior) |
+| `proposal.css` | Styles for customer proposal pages; loads after `styles.css` and reuses its tokens |
+| `mohave/index.html` | Pilot and pricing proposal for one customer, served at `/mohave/` |
 | `assets/fonts/` | Barlow Condensed and Zilla Slab, self-hosted |
 | `assets/planner-schedule-live.jpg` | Current Production Planner schedule with seeded demo data, Fig. 2 |
 | `assets/cultivo-mark.svg` | The product mark used by the live Cultivo app |
@@ -54,7 +56,16 @@ The full system is the `cultivo_brand_system_machine_age` record in the Praxis B
 
 Customer proof on this page stays anonymous: "a working Arizona facility since 2025." Cult is not named. Do not add a logo, a customer name, or a metric that is not already on the page without checking first.
 
-Pricing is not ratified. Do not put numbers on this page.
+Pricing is not ratified. Do not put numbers on the landing page.
+
+## Customer proposal pages
+
+A proposal page such as `/mohave/` carries the numbers quoted to that one customer. It is not a public price list.
+
+- It is not linked from the landing page and must stay that way.
+- It is marked `noindex` in the page head and by an `X-Robots-Tag` header in `vercel.json`. Add the same header rule for any new proposal path.
+- It is not access-protected. Anyone with the URL can read it, and this repository is public, so only publish what the customer and Praxis are both comfortable having in the open.
+- Proof claims on a proposal page still need sign-off before they are reused on the landing page.
 
 ## A note on the assets
 

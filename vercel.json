@@ -10,5 +10,16 @@
       "destination": "/#planner",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/mohave(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
   ]
 }
