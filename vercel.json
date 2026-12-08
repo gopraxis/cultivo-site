@@ -9,6 +9,16 @@
       "source": "/calculator",
       "destination": "/#planner",
       "permanent": true
+    },
+    {
+      "source": "/mojave",
+      "destination": "/mohave/",
+      "permanent": false
+    },
+    {
+      "source": "/mojave/(.*)",
+      "destination": "/mohave/",
+      "permanent": false
     }
   ],
   "headers": [
