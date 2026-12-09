@@ -8,7 +8,7 @@ const CLR={plan:'#7DA6B7',mom:'#C9A24B',clone:'#BDAE72',veg:'#77A58E',flower:'#D
 /* ---------- facility configs (the loader) ---------- */
 const CONFIGS={
  cult:{
-  label:'CULT-PATTERN · AZ', clock:'AZ',
+  label:'INDOOR FLOWER · AZ', clock:'AZ',
   stages:{clone:14,veg:28,flower:63,dry:10,trim:5,cure:14,test:14,pack:5,ship:3},
   flowerRooms:3, plantsBase:190, plantsVar:50, wetBase:90, wetVar:45,
   crew:{cultMgr:'Andrew',pp:'Laura',inv:'Josie',tech:'Sam'},
