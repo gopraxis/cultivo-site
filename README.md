@@ -33,7 +33,7 @@ Make changes on a branch, open a PR, and check the preview URL Vercel posts befo
 | `mohave/index.html` | Pilot and pricing proposal for one customer, served at `/mohave/` |
 | `assets/fonts/` | Barlow Condensed and Zilla Slab, self-hosted |
 | `assets/app-planner.jpg` | Production Planner capture from a customer workspace, with the organization and facility names masked |
-| `assets/app-yield-overview.jpg`, `assets/app-yield-rooms.jpg` | Yield Intelligence captures from the same customer workspace, names masked. The figures are that customer's real yields and values |
+| `assets/app-yield-overview.jpg`, `assets/app-yield-rooms.jpg` | Yield Intelligence screens rebuilt with sample data. The figures are illustrative and must stay labelled as sample data on the page |
 | `assets/app-menu-builder.jpg` | Menu Builder capture from the Cultivo Demo workspace (seeded data) |
 | `assets/planner-schedule-live.jpg` | Earlier light-mode planner image with seeded demo data. No longer used on the page |
 | `assets/cultivo-mark.svg` | The product mark used by the live Cultivo app |
